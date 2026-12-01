@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/RedstoneDetector.iml" filepath="$PROJECT_DIR$/RedstoneDetector.iml" />
+      <module fileurl="file://$PROJECT_DIR$/paper/redstonedetector-paper.iml" filepath="$PROJECT_DIR$/paper/redstonedetector-paper.iml" />
+      <module fileurl="file://$PROJECT_DIR$/sponge/redstonedetector-sponge.iml" filepath="$PROJECT_DIR$/sponge/redstonedetector-sponge.iml" />
     </modules>
   </component>
 </project>

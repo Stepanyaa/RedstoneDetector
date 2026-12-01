@@ -1,0 +1,24 @@
+{
+  "loader": {
+    "name": "java_plain",
+    "version": "1.0"
+  },
+  "license": "MIT",
+  "plugins": [
+    {
+      "id": "redstonedetector",
+      "name": "RedstoneDetector",
+      "version": "1.4.0",
+      "entrypoint": "ru.stepanyaa.redstoneDetector.sponge.SpongeNativePlugin",
+      "description": "Redstone lag detector for SpongeAPI 8 and newer.",
+      "dependencies": [
+        {
+          "id": "spongeapi",
+          "version": "[8.0.0,19.0.0)",
+          "load-order": "after",
+          "optional": false
+        }
+      ]
+    }
+  ]
+}

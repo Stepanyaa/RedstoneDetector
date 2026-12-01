@@ -1,0 +1,61 @@
+
+language: en_us
+per-player-language: true
+
+critical-tps: 15.0
+
+max-redstone: 100
+
+max-entities: 100
+
+freeze-duration: 300
+
+chunk-data-retention: 24
+
+
+
+storage:
+  chunk-data: sqlite
+  sqlite-file: chunk-data.db
+
+discord:
+  enabled: false
+  webhook-url: ""
+  notify-low-tps: true
+  notify-freeze: true
+
+notifications:
+  persist-player-preferences: true
+  prompt-admin-on-join: true
+  nearby-player-radius: 64
+
+throttle:
+  enabled: true
+  auto:
+    enabled: false
+    tps-below: 15.0
+    hopper-updates-per-second: 120
+    factor: 2
+
+worldguard:
+  enabled: true
+
+protection:
+  whitelisted-chunks: []
+  whitelisted-owners: []
+  only-foreign-farms: false
+  own-owners: []
+
+luckperms:
+  enabled: false
+  group-thresholds:
+    default:
+      min-updates-per-second: 0
+      min-mechanisms: 0
+      min-mspt: 0.0
+
+reports:
+  history-retention-days: 30
+  sample-interval-seconds: 60
+
+config-version: "1.4.0"
