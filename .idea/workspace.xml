@@ -4,43 +4,125 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d724d5e9-b186-418e-b2ce-006aadce0287" name="Changes" comment="Fixed the year in the license.">
+    <list default="true" id="5c72ac0d-d080-45e7-8666-2de182e20a16" name="Changes" comment="Update 1.3.0">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_30_10_2025_9_29__Changes_.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RedstoneDetector.iml" beforeDir="false" afterPath="$PROJECT_DIR$/RedstoneDetector.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/LICENSE" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RedstoneDetector.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/ActivityAnalyzer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/ChunkCoordinate.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/ChunkData.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/BlockKinds.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/ChunkScan.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/DetectorEngine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/EngineMessages.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/EngineScheduler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/EngineSettings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/FreezeJournal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/FreezeRecord.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/LagSignal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/PositionActivityDetector.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/SculkSensorDetector.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/TrapdoorDetector.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/WorldAccess.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/platform/DetectorTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/redstonedetector-paper.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/ChatListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/ConfigManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/ConfigUpdater.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/CoreProtectBridge.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/FileManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/GuiManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/LogUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/MessageManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/RedstoneDetector.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/ScanManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/TPSMonitor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/UpdateChecker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/integration/ChunkHistory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/integration/CoreProtectHook.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/BukkitSchedulerBackend.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/FoliaSchedulerBackend.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/PlatformDetector.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/PlatformType.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/Platforms.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/SchedulerBackend.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/blocks.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/config.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/gui.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/de_de.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/en_us.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/es_es.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/fr_fr.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/it_it.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/ja_jp.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/nl_nl.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/pl_pl.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/pt_br.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/ru_ru.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/tr_tr.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/uk_ua.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/zh_cn.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/performance.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/plugin.yml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/ConfigManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/ConfigManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/GuiManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/GuiManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/MessageManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/MessageManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/RedstoneDetector.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/RedstoneDetector.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/UpdateChecker.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/UpdateChecker.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/config.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/config.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/messages_de.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/messages_en.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/messages_fr.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/messages_pl.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/messages_pt.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/messages_ru.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/messages_tr.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/plugin.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/redstonedetector-sponge.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeApi.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeBootstrap.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeCommands.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeConfigUpdater.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeDetector.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeEvents.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeFreezeManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeGuiManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeLog.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeMessages.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeMetrics.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongePlayerEvents.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongePreEvents.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeScanManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeScheduler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeTpsMonitor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeUpdateChecker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeViewers.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeWorldAccess.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeYaml.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/META-INF/sponge_plugins.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/blocks.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/config.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/gui.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/de_de.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/en_us.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/es_es.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/fr_fr.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/it_it.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/ja_jp.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/nl_nl.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/pl_pl.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/pt_br.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/ru_ru.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/tr_tr.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/uk_ua.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/zh_cn.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/performance.yml" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Class" />
-      </list>
-    </option>
-  </component>
   <component name="Git.Settings">
-    <option name="RECENT_BRANCH_BY_REPOSITORY">
-      <map>
-        <entry key="$PROJECT_DIR$" value="master" />
-      </map>
-    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -52,189 +134,74 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/Stepanyaa/RedstoneDetector.git&quot;,
-    &quot;accountId&quot;: &quot;2b10f787-eac0-4962-aed8-54ec39fb236b&quot;
+    &quot;accountId&quot;: &quot;8e259fa4-8429-465b-a04f-f724e3fbf63d&quot;
   }
 }</component>
   <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 0
 }</component>
-  <component name="ProjectId" id="34hom9lUzYG8LkuE3sipqMAkSev" />
+  <component name="ProjectId" id="3HAccEbfGU92lV1U111cTfli0zA" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Maven.RedstoneDetector [clean].executor": "Run",
-    "Maven.RedstoneDetector [package].executor": "Run",
-    "Maven.RedstoneDetector [verify].executor": "Run",
+    "Maven.redstonedetector-common [clean].executor": "Run",
+    "Maven.redstonedetector-common [package].executor": "Run",
+    "Maven.redstonedetector-parent [clean].executor": "Run",
+    "Maven.redstonedetector-parent [package].executor": "Run",
+    "Maven.redstonedetector-sponge [clean].executor": "Run",
+    "Maven.redstonedetector-sponge [package].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/Stepan/IdeaProjects/Redstone detector/src/main/resources/lang",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+    "project.structure.side.proportion": "0.2"
   }
 }]]></component>
-  <component name="RecentsManager">
-    <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\Stepan\IdeaProjects\Redstone detector\src\main\resources\lang" />
-    </key>
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\Stepan Karpov\IdeaProjects\Redstone detector\src\main\resources" />
-      <recent name="C:\Users\Stepan Karpov\IdeaProjects\Redstone detector\src\main\resources\lang" />
-      <recent name="C:\Users\Stepan Karpov\IdeaProjects\Redstone detector\src\main\java\ru\stepanyaa\redstoneDetector" />
-      <recent name="C:\Users\Stepan Karpov\Desktop\Redstone detector\src\main" />
-      <recent name="C:\Users\Stepan Karpov\Desktop\Redstone detector\src\src\main\resources" />
-    </key>
-    <key name="CopyClassDialog.RECENTS_KEY">
-      <recent name="" />
-    </key>
-  </component>
-  <component name="RunManager">
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="mcdev-temp-root" />
-      <option name="filePath" />
-      <method v="2" />
-    </configuration>
-  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="d724d5e9-b186-418e-b2ce-006aadce0287" name="Changes" comment="" />
-      <created>1761675323511</created>
+      <changelist id="5c72ac0d-d080-45e7-8666-2de182e20a16" name="Changes" comment="" />
+      <created>1785314390414</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1761675323511</updated>
+      <updated>1785314390414</updated>
     </task>
-    <task id="LOCAL-00001" summary="1.0.0-SNAPSHOT">
+    <task id="LOCAL-00001" summary="Major Update 1.2.0">
       <option name="closed" value="true" />
-      <created>1761808943716</created>
+      <created>1785315855313</created>
       <option name="number" value="00001" />
       <option name="presentableId" value="LOCAL-00001" />
       <option name="project" value="LOCAL" />
-      <updated>1761808943716</updated>
+      <updated>1785315855314</updated>
     </task>
-    <task id="LOCAL-00002" summary="v1.0.1">
+    <task id="LOCAL-00002" summary="Update 1.3.0">
       <option name="closed" value="true" />
-      <created>1764680539546</created>
+      <created>1787263336594</created>
       <option name="number" value="00002" />
       <option name="presentableId" value="LOCAL-00002" />
       <option name="project" value="LOCAL" />
-      <updated>1764680539546</updated>
+      <updated>1787263336594</updated>
     </task>
-    <task id="LOCAL-00003" summary="v1.0.2">
-      <option name="closed" value="true" />
-      <created>1766411401337</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1766411401337</updated>
-    </task>
-    <task id="LOCAL-00004" summary="v1.0.3">
-      <option name="closed" value="true" />
-      <created>1767703889560</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1767703889560</updated>
-    </task>
-    <task id="LOCAL-00005" summary="Hotfix v1.0.4">
-      <option name="closed" value="true" />
-      <created>1767782599264</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1767782599264</updated>
-    </task>
-    <task id="LOCAL-00006" summary="v1.0.5 Spigot and CraftBukkit support  New languages">
-      <option name="closed" value="true" />
-      <created>1770830206409</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1770830206409</updated>
-    </task>
-    <task id="LOCAL-00007" summary="v1.0.6 Overall plugin optimization improved. The internal structure of the plugin has been changed&#10;Fixed a Purpur‑core bug where the wrong TPS‑scanning function was being used. Implemented a dedicated TPS calculation system for Purpur with 10‑second averaging — eliminates micro‑lag caused by world auto‑saves">
-      <option name="closed" value="true" />
-      <created>1773162136856</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1773162136856</updated>
-    </task>
-    <task id="LOCAL-00008" summary="V1.0.7">
-      <option name="closed" value="true" />
-      <created>1774810768315</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1774810768315</updated>
-    </task>
-    <task id="LOCAL-00009" summary="Added missing files">
-      <option name="closed" value="true" />
-      <created>1777065864838</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1777065864838</updated>
-    </task>
-    <task id="LOCAL-00010" summary="Fixed a problem with languages. &quot;No English massage in the file #1&quot;">
-      <option name="closed" value="true" />
-      <created>1777358998107</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1777358998107</updated>
-    </task>
-    <task id="LOCAL-00011" summary="Fixed the year in the license.">
-      <option name="closed" value="true" />
-      <created>1778779664152</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
-      <option name="project" value="LOCAL" />
-      <updated>1778779664152</updated>
-    </task>
-    <option name="localTasksCounter" value="12" />
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="TAB_STATES">
-      <map>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
-  </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="1.0.0-SNAPSHOT" />
-    <MESSAGE value="v1.0.1" />
-    <MESSAGE value="v1.0.2" />
-    <MESSAGE value="v1.0.3" />
-    <MESSAGE value="Hotfix v1.0.4" />
-    <MESSAGE value="v1.0.5 Spigot and CraftBukkit support  New languages" />
-    <MESSAGE value="v1.0.6 Overall plugin optimization improved. The internal structure of the plugin has been changed&#10;Fixed a Purpur‑core bug where the wrong TPS‑scanning function was being used. Implemented a dedicated TPS calculation system for Purpur with 10‑second averaging — eliminates micro‑lag caused by world auto‑saves" />
-    <MESSAGE value="V1.0.7" />
-    <MESSAGE value="Added missing files" />
-    <MESSAGE value="Fixed a problem with languages. &quot;No English massage in the file #1&quot;" />
-    <MESSAGE value="Fixed the year in the license." />
-    <option name="LAST_COMMIT_MESSAGE" value="Fixed the year in the license." />
+    <MESSAGE value="Major Update 1.2.0" />
+    <MESSAGE value="Update 1.3.0" />
+    <option name="LAST_COMMIT_MESSAGE" value="Update 1.3.0" />
   </component>
 </project>

@@ -1,0 +1,38 @@
+
+chunks-per-tick: 3
+
+scan-on-low-tps: true
+
+scan-loaded-chunks: true
+
+heavy-scan-radius: 10000
+heavy-scan-chunks-per-tick-base: 5
+
+stats-cache-ms: 1000
+
+scan-cooldown-ms: 3000
+
+
+intelligent-freeze-enabled: true
+
+update-score-threshold: 200
+
+auto-freeze-updates-per-second: 800
+
+low-tps-freeze-updates-per-second: 300
+
+auto-unfreeze-seconds: 60
+
+server-mspt-threshold: 45.0
+chunk-mspt-threshold: 8.0
+sustained-lag-seconds: 3
+
+culprit-min-updates-per-second: 400
+culprit-min-mechanisms: 30
+baseline-mspt: 20.0
+global-freeze-enabled: true
+global-freeze-after-seconds: 10
+
+merge-adjacent-chunks: true
+
+config-version: "1.4.0"

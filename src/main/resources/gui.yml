@@ -1,0 +1,11 @@
+
+use-color-indicators: true
+
+dashboard-title: "&8\u00bb &cRedstone&fDetector &8\u00ab"
+
+chunk-info-title: "&8Chunk Info"
+
+load-medium-threshold: 150
+load-high-threshold: 400
+
+config-version: "1.4.0"

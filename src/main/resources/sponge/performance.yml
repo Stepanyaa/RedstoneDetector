@@ -1,0 +1,92 @@
+
+chunks-per-tick: 3
+
+scan-on-low-tps: true
+
+scan-loaded-chunks: true
+
+heavy-scan-radius: 10000
+heavy-scan-chunks-per-tick-base: 5
+
+stats-cache-ms: 1000
+
+scan-cooldown-ms: 3000
+
+
+intelligent-freeze-enabled: true
+
+update-score-threshold: 200
+
+auto-freeze-updates-per-second: 800
+
+low-tps-freeze-updates-per-second: 300
+
+auto-unfreeze-seconds: 60
+
+server-mspt-threshold: 45.0
+chunk-mspt-threshold: 8.0
+sustained-lag-seconds: 3
+
+culprit-min-updates-per-second: 400
+culprit-min-mechanisms: 30
+baseline-mspt: 20.0
+global-freeze-enabled: true
+global-freeze-after-seconds: 10
+
+merge-adjacent-chunks: true
+
+
+min-tracked-mechanisms: 8
+
+min-tracked-entities: 0
+
+forget-idle-chunks-after-seconds: 300
+
+cost-estimate-min-updates-per-second: 40
+
+config-version: "1.4.0"
+
+scan-budget-micros: 1000
+
+hard-stop-after-seconds: 3
+
+global-freeze-min-seconds: 15
+
+freeze-action-cooldown-seconds: 20
+
+forced-scan-cooldown-seconds: 300
+
+
+detector-sensitivity: 1.0
+sculk-detector-enabled: true
+trapdoor-detector-enabled: true
+
+sculk-activations-per-second: 60
+sculk-group-size: 6
+sculk-position-rate: 5
+sculk-repeat-burst: 30
+sculk-loop-seconds: 5
+sculk-repeat-window-millis: 150
+
+trapdoor-toggles-per-second: 80
+trapdoor-cluster-size: 8
+trapdoor-position-rate: 6
+trapdoor-repeat-burst: 40
+trapdoor-loop-seconds: 4
+trapdoor-repeat-window-millis: 120
+
+
+freeze-radius: 0
+max-freeze-seconds: 300
+auto-unfreeze: true
+
+
+gui-refresh-ticks: 20
+scan-interval-ticks: 20
+
+
+ignored-worlds: []
+ignored-chunks: []
+ignored-blocks: []
+
+debug-logging: false

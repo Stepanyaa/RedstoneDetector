@@ -1,0 +1,26 @@
+
+redstone-blocks:
+  - REDSTONE_WIRE
+  - REPEATER
+  - COMPARATOR
+  - PISTON
+  - STICKY_PISTON
+  - OBSERVER
+  - DISPENSER
+  - DROPPER
+  - HOPPER
+  - REDSTONE_TORCH
+  - REDSTONE_BLOCK
+  - LEVER
+  - STONE_BUTTON
+  - OAK_BUTTON
+  - TRIPWIRE_HOOK
+  - TARGET
+
+optional-blocks:
+  - SCULK_SENSOR
+  - CALIBRATED_SCULK_SENSOR
+  - CRAFTER
+  - COPPER_BULB
+
+config-version: "1.4.0"
