@@ -1,5 +1,5 @@
 name: RedstoneDetector
-version: '1.4.0'
+version: '1.4.1'
 main: ru.stepanyaa.redstoneDetector.RedstoneDetector
 api-version: "1.16"
 folia-supported: true

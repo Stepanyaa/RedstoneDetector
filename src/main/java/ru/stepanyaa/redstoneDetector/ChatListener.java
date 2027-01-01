@@ -114,14 +114,17 @@ public class ChatListener implements Listener {
         if (pendingCleanup != null) {
             pendingCleanup.cancel();
         }
-        if (promptedThisSession.add(uuid)
-                && plugin.getConfig().getBoolean("notifications.prompt-admin-on-join", true)
-                && !plugin.notificationsEnabled(uuid)) {
+        if (plugin.getConfig().getBoolean("notifications.prompt-admin-on-join", true)
+                && !plugin.notificationsEnabled(uuid)
+                && !plugin.hasSeenNotificationPrompt(uuid)
+                && promptedThisSession.add(uuid)) {
             Platforms.scheduler().delay(40L, () -> {
                 if (player.isOnline() && (player.hasPermission("redstonedetector.admin") || player.isOp())
-                        && !plugin.notificationsEnabled(uuid)) {
+                        && !plugin.notificationsEnabled(uuid)
+                        && plugin.markNotificationPrompted(uuid)) {
                     plugin.sendNotificationOptInPrompt(player);
                 }
+                promptedThisSession.remove(uuid);
             });
         }
     }

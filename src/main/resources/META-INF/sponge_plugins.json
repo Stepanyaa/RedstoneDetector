@@ -8,7 +8,7 @@
     {
       "id": "redstonedetector",
       "name": "RedstoneDetector",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "entrypoint": "ru.stepanyaa.redstoneDetector.sponge.SpongeNativePlugin",
       "description": "Redstone lag detector for SpongeAPI 8 and newer.",
       "dependencies": [

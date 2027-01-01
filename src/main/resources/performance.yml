@@ -35,4 +35,4 @@ global-freeze-after-seconds: 10
 
 merge-adjacent-chunks: true
 
-config-version: "1.4.0"
+config-version: "1.4.1"

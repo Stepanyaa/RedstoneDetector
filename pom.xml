@@ -6,7 +6,7 @@
 
     <groupId>ru.stepanyaa</groupId>
     <artifactId>RedstoneDetector</artifactId>
-    <version>1.4.0</version>
+    <version>1.4.1</version>
     <packaging>jar</packaging>
 
     <name>RedstoneDetector</name>
@@ -18,7 +18,7 @@
         <maven.compiler.target>8</maven.compiler.target>
         <sponge.api.version>8.2.0</sponge.api.version>
         <spigot.api.version>1.16.5-R0.1-SNAPSHOT</spigot.api.version>
-        <faststats.version>0.28.0</faststats.version>
+        <faststats.version>0.30.2</faststats.version>
         <gson.version>2.10.1</gson.version>
         <bstats.version>3.2.1</bstats.version>
         <sqlite.version>3.47.2.0</sqlite.version>

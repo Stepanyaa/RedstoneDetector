@@ -23,4 +23,4 @@ optional-blocks:
   - CRAFTER
   - COPPER_BULB
 
-config-version: "1.4.0"
+config-version: "1.4.1"

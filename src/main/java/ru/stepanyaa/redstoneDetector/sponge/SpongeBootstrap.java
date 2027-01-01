@@ -37,7 +37,7 @@ public final class SpongeBootstrap {
         } catch (Throwable unavailable) {
 
         }
-        return "1.4.0";
+        return "1.4.1";
     }
 
     private Object container() {

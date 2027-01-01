@@ -44,7 +44,7 @@ forget-idle-chunks-after-seconds: 300
 
 cost-estimate-min-updates-per-second: 40
 
-config-version: "1.4.0"
+config-version: "1.4.1"
 
 scan-budget-micros: 1000
 

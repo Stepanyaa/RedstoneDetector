@@ -98,6 +98,7 @@ public class RedstoneDetector extends JavaPlugin implements Listener, TabComplet
     private final Map<ChunkCoordinate, Integer> autoThrottleFactors = new ConcurrentHashMap<>();
     private final Map<ChunkCoordinate, AtomicInteger> throttleCounters = new ConcurrentHashMap<>();
     private final Set<UUID> notifyPlayers = ConcurrentHashMap.newKeySet();
+    private final Set<UUID> promptedNotificationPlayers = ConcurrentHashMap.newKeySet();
     private final Map<ChunkCoordinate, FreezeRecord> activeFreezeRecords = new ConcurrentHashMap<>();
     private final Deque<FreezeRecord> freezeHistory = new ArrayDeque<>();
     private final Object freezeHistoryLock = new Object();
@@ -2819,22 +2820,49 @@ public class RedstoneDetector extends JavaPlugin implements Listener, TabComplet
 
     private void loadNotificationPreferences() {
         notifyPlayers.clear();
-        if (notificationFile == null
-                || !getConfig().getBoolean("notifications.persist-player-preferences", true)) return;
+        promptedNotificationPlayers.clear();
+        if (notificationFile == null || !notificationFile.isFile()) return;
+
         YamlConfiguration yaml = YamlConfiguration.loadConfiguration(notificationFile);
-        for (String value : yaml.getStringList("players")) {
-            try { notifyPlayers.add(UUID.fromString(value)); }
+        if (getConfig().getBoolean("notifications.persist-player-preferences", true)) {
+            for (String value : yaml.getStringList("players")) {
+                try { notifyPlayers.add(UUID.fromString(value)); }
+                catch (IllegalArgumentException ignored) { }
+            }
+        }
+        for (String value : yaml.getStringList("prompted-players")) {
+            try { promptedNotificationPlayers.add(UUID.fromString(value)); }
             catch (IllegalArgumentException ignored) { }
         }
     }
 
-    private void saveNotificationPreferences() {
-        if (notificationFile == null
-                || !getConfig().getBoolean("notifications.persist-player-preferences", true)) return;
-        YamlConfiguration yaml = new YamlConfiguration();
-        List<String> players = new ArrayList<>();
-        for (UUID uuid : notifyPlayers) players.add(uuid.toString());
-        yaml.set("players", players);
+    public boolean hasSeenNotificationPrompt(UUID player) {
+        return player != null && promptedNotificationPlayers.contains(player);
+    }
+
+    public boolean markNotificationPrompted(UUID player) {
+        if (player == null || !promptedNotificationPlayers.add(player)) return false;
+        saveNotificationPreferences();
+        return true;
+    }
+
+    private synchronized void saveNotificationPreferences() {
+        if (notificationFile == null) return;
+
+        YamlConfiguration yaml = notificationFile.isFile()
+                ? YamlConfiguration.loadConfiguration(notificationFile)
+                : new YamlConfiguration();
+
+        if (getConfig().getBoolean("notifications.persist-player-preferences", true)) {
+            List<String> players = new ArrayList<>();
+            for (UUID uuid : notifyPlayers) players.add(uuid.toString());
+            yaml.set("players", players);
+        }
+
+        List<String> promptedPlayers = new ArrayList<>();
+        for (UUID uuid : promptedNotificationPlayers) promptedPlayers.add(uuid.toString());
+        yaml.set("prompted-players", promptedPlayers);
+
         try { yaml.save(notificationFile); }
         catch (IOException failure) { getLogger().warning("Could not save notification preferences: " + failure.getMessage()); }
     }

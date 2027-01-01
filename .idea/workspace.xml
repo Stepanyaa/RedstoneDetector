@@ -4,118 +4,59 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5c72ac0d-d080-45e7-8666-2de182e20a16" name="Changes" comment="Update 1.3.0">
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+    <list default="true" id="5c72ac0d-d080-45e7-8666-2de182e20a16" name="Changes" comment="Update 1.4.1">
+      <change beforePath="$PROJECT_DIR$/.github/ISSUE_TEMPLATE/bug_report.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/ISSUE_TEMPLATE/bug_report.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/ISSUE_TEMPLATE/custom.md" beforeDir="false" afterPath="$PROJECT_DIR$/.github/ISSUE_TEMPLATE/custom.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/ISSUE_TEMPLATE/feature_request.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/ISSUE_TEMPLATE/feature_request.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_30_10_2025_9_29__Changes_.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/LICENSE" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RedstoneDetector.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/pom.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/ActivityAnalyzer.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/ChunkCoordinate.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/ChunkData.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/BlockKinds.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/ChunkScan.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/DetectorEngine.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/EngineMessages.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/EngineScheduler.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/EngineSettings.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/FreezeJournal.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/FreezeRecord.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/LagSignal.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/PositionActivityDetector.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/SculkSensorDetector.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/TrapdoorDetector.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/core/WorldAccess.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/ru/stepanyaa/redstoneDetector/platform/DetectorTask.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/pom.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/redstonedetector-paper.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/ChatListener.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/ConfigManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/ConfigUpdater.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/CoreProtectBridge.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/FileManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/GuiManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/LogUtil.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/MessageManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/RedstoneDetector.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/ScanManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/TPSMonitor.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/UpdateChecker.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/integration/ChunkHistory.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/integration/CoreProtectHook.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/BukkitSchedulerBackend.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/FoliaSchedulerBackend.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/PlatformDetector.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/PlatformType.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/Platforms.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/ru/stepanyaa/redstoneDetector/platform/SchedulerBackend.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/blocks.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/config.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/gui.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/de_de.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/en_us.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/es_es.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/fr_fr.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/it_it.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/ja_jp.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/nl_nl.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/pl_pl.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/pt_br.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/ru_ru.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/tr_tr.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/uk_ua.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/lang/zh_cn.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/performance.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/resources/plugin.yml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/pom.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/redstonedetector-sponge.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeApi.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeBootstrap.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeCommands.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeConfig.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeConfigUpdater.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeDetector.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeEvents.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeFreezeManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeGuiManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeLog.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeMessages.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeMetrics.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongePlayerEvents.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongePreEvents.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeScanManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeScheduler.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeTpsMonitor.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeUpdateChecker.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeViewers.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeWorldAccess.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/java/ru/stepanyaa/redstoneDetector/sponge/sponge/SpongeYaml.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/META-INF/sponge_plugins.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/blocks.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/config.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/gui.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/de_de.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/en_us.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/es_es.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/fr_fr.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/it_it.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/ja_jp.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/nl_nl.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/pl_pl.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/pt_br.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/ru_ru.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/tr_tr.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/uk_ua.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/lang/zh_cn.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponge/src/main/resources/performance.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/ChatListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/ChatListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/RedstoneDetector.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/RedstoneDetector.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/sponge/SpongeBootstrap.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/sponge/SpongeBootstrap.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/sponge/SpongeConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/sponge/SpongeConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/sponge/SpongeDetector.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/stepanyaa/redstoneDetector/sponge/SpongeDetector.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/META-INF/sponge_plugins.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/META-INF/sponge_plugins.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/blocks.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/blocks.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/config.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/config.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/gui.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/gui.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/de_de.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/de_de.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/en_us.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/en_us.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/es_es.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/es_es.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/fr_fr.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/fr_fr.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/it_it.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/it_it.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/ja_jp.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/ja_jp.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/nl_nl.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/nl_nl.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/pl_pl.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/pl_pl.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/pt_br.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/pt_br.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/ru_ru.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/ru_ru.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/tr_tr.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/tr_tr.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/uk_ua.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/uk_ua.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/zh_cn.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/zh_cn.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/performance.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/performance.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/plugin.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/blocks.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/blocks.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/config.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/config.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/gui.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/gui.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/de_de.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/de_de.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/en_us.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/en_us.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/es_es.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/es_es.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/fr_fr.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/fr_fr.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/it_it.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/it_it.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/ja_jp.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/ja_jp.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/nl_nl.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/nl_nl.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/pl_pl.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/pl_pl.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/pt_br.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/pt_br.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/ru_ru.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/ru_ru.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/tr_tr.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/tr_tr.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/uk_ua.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/uk_ua.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/lang/zh_cn.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/lang/zh_cn.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/sponge/performance.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sponge/performance.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -148,6 +89,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Maven.RedstoneDetector [package].executor": "Run",
     "Maven.redstonedetector-common [clean].executor": "Run",
     "Maven.redstonedetector-common [package].executor": "Run",
     "Maven.redstonedetector-parent [clean].executor": "Run",
@@ -198,6 +140,17 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Major Update 1.2.0" />

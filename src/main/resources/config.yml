@@ -58,4 +58,4 @@ reports:
   history-retention-days: 30
   sample-interval-seconds: 60
 
-config-version: "1.4.0"
+config-version: "1.4.1"
